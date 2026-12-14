@@ -19,19 +19,19 @@ public class J022_ClassesObjects {
         s1.print();
         s2.print();
     }
-}
 
-class Student {
-    String name;
-    int age;
-    int rollNumber;
-    String college;
+    static class Student {
+        String name;
+        int age;
+        int rollNumber;
+        String college;
 
-    void markAttendance() {
-        System.out.println("Attendance marked by " + name);
-    }
+        void markAttendance() {
+            System.out.println("Attendance marked by " + name);
+        }
 
-    void print() {
-        System.out.println(name + ", " + age + ", " + rollNumber + ", " + college);
+        void print() {
+            System.out.println(name + ", " + age + ", " + rollNumber + ", " + college);
+        }
     }
 }
